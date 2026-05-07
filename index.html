@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Laboratoire de Biologie Moléculaire et Génétique</title>
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f8ff; /* bleu ciel très clair */
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color: #00bfff; /* bleu ciel vif */
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        background-color: #e6f7ff; /* bleu pastel */
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #007acc; /* bleu moyen */
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #005b99; /* bleu foncé au survol */
+    }
+
+    section {
+        width: 80%;
+        margin: 30px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #007acc; /* titres en bleu */
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+
+    table, th, td {
+        border: 1px solid #00bfff;
+    }
+
+    th {
+        background-color: #00bfff;
+        color: white;
+        padding: 8px;
+    }
+
+    td {
+        background-color: #f9f9f9;
+        padding: 8px;
+    }
+
+    footer {
+        background-color: #007acc;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+    }
+
+    a {
+        color: #00bfff;
+    }
+
+    a:hover {
+        text-decoration: underline;
+        color: #005b99;
+    }
+</style>
+</head>
+<body>
+    <header>
+  <h1>Laboratoire de Biologie Moléculaire et Génétique</h1>
+  <p>Université Abdelmalek Essaâdi</p>
+    <img src="logo.jpeg" alt="Logo du laboratoire" width="80">
+    <h1>Laboratoire de Biologie </h1>
+    <p>Université Abdelmalek Essaâdi</p>
+</header>
+<nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#experiences">Expériences</a>
+  <a href="#catalogue">Catalogue</a>
+  <a href="#contact">Contact</a>
+</nav>
+<section id="accueil">
+    <h2>Bienvenue</h2>
+    <p>nous sommes Aya Bouras ,Ikhlass Ouhdirou et Hajae El Alami, étudiantes passionnées par le développement web et la biologie numérique. 
+       Ce site présente notre laboratoire et ses activités.</p>
+</section>
+<section id="experiences">
+    <h2>Expériences du laboratoire</h2>
+    <ul>
+        <li>Analyse ADN</li>
+        <li>Culture cellulaire</li>
+        <li>PCR</li>
+        <li>Microscopie</li>
+        <li>Séquençage génétique</li>
+    </ul>
+</section>
+<section id="commandes">
+    <h2>Catalogue de réactifs</h2>
+    <table border="1">
+        <tr>
+            <th>Produit</th>
+            <th>Quantité</th>
+            <th>Prix indicatif</th>
+        </tr>
+        <tr>
+            <td>Acide sulfurique</td>
+            <td>500 mL</td>
+            <td>150 MAD</td>
+        </tr>
+        <tr>
+            <td>Glucose</td>
+            <td>1 Kg</td>
+            <td>200 MAD</td>
+        </tr>
+    </table>
+</section>
+<section id="contact">
+    <h2>Coordonnées</h2>
+    <ul>
+        <li>Nom : Aya Bouras</li>
+        <li>Email : <a href="mailto:ayaimane.bouras@gmail.com">ayaimane.bouras@gmail.com</a></li>
+        <li>Téléphone : <a href="tel:0653018588">0653018588</a></li>
+        <li>Adresse : Mechra Bel Ksiri, Rabat-Salé-Kénitra, Maroc</li>
+        <li><a href="https://www.linkedin.com/in/aya-bouras" target="_blank">Profil LinkedIn</a></li>
+    </ul>
+</section>
+<section id="accueil" style="background:url('images/labo.jpg') no-repeat center; background-size:cover; color:white; text-align:center; padding:80px;">
+  <h2>Innovation et Recherche Scientifique</h2>
+  <p>Analyse ADN • Culture cellulaire • PCR • Microscopie • Séquençage</p>
+</section>
+<section id="experiences">
+  <h2>Nos Activités</h2>
+  <ul>
+    <li>Analyse ADN</li>
+    <li>Culture cellulaire</li>
+    <li>PCR</li>
+    <li>Microscopie</li>
+    <li>Séquençage</li>
+  </ul>
+</section>
+<section id="catalogue">
+  <h2>Catalogue de Réactifs</h2>
+  <table border="1">
+    <tr>
+      <th>Produit</th>
+      <th>Quantité</th>
+      <th>Prix indicatif</th>
+    </tr>
+    <tr>
+      <td>Acide sulfurique</td>
+      <td>500 mL</td>
+      <td>150 MAD</td>
+    </tr>
+    <tr>
+      <td>Glucose</td>
+      <td>1 Kg</td>
+      <td>200 MAD</td>
+    </tr>
+  </table>
+</section>
+<section id="contact">
+  <h2>Formulaire de demande d’intervention</h2>
+  <form action="#" method="post">
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <label for="prenom">Prénom :</label>
+    <input type="text" id="prenom" name="prenom" required>
+
+    <label for="experience">Expérience concernée :</label>
+    <input type="text" id="experience" name="experience" required>
+
+    <label for="date">Date prévue :</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="probleme">Type de problème :</label>
+    <textarea id="probleme" name="probleme" rows="5" required></textarea>
+
+    <button type="submit">Envoyer</button>
+    <button type="reset">Réinitialiser</button>
+  </form>
+</section>
+<footer>
+  <p>&copy; 2026 Laboratoire de Biologie - Aya Bouras</p>
+  <p><a href="#accueil">Retour en haut</a></p>
+</footer>
+</body>
+</html>
